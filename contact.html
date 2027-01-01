@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Aurevant Digital Advisory</title>
+  <meta name="description" content="Contact Aurevant to learn more about our expertise in Cybersecurity, System Design, and Digital Experience." />
+  <link rel="icon" type="image/svg+xml" href="aurevant.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <img src="aurevant.svg" alt="Aurevant logo" />
+        <span class="brand-text">
+          <span class="brand-name">Aurevant</span>
+          <span class="brand-sub">Digital Advisory</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="industries.html">Industries</a></li>
+        <li><a href="clients.html">Clients</a></li>
+        <li><a href="team.html">Management Team</a></li>
+        <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+        <li class="lang-switch">
+          <select id="lang-select" aria-label="Language">
+            <option value="en">EN</option>
+            <option value="fr">FR</option>
+            <option value="es">ES</option>
+            <option value="it">IT</option>
+          </select>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero-compact">
+      <div class="container">
+        <div class="eyebrow">Connect With Aurevant</div>
+        <h1>Let’s start a <em>conversation</em></h1>
+        <p class="hero-lead">
+          Want to know more about us, explore a cybersecurity or system design review, or request an Aurevant Website Analyzer report? Reach out directly by email.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2" style="align-items:start;">
+        <!-- Direct Email Box -->
+        <div>
+          <div class="contact-email-box">
+            <div class="eyebrow">Direct Inquiries</div>
+            <h2 style="font-family:var(--serif);font-size:1.7rem;font-weight:400;color:#fff;">Write to our team</h2>
+            <p style="color:var(--text-muted);font-size:0.94rem;margin-top:0.45rem;">
+              For general inquiries, advisory discussions, partnership opportunities, or to learn more about our management team:
+            </p>
+            <div class="email-display">contact@aurevant.digital</div>
+            <div class="btn-row">
+              <a href="mailto:contact@aurevant.digital" class="btn btn-gold">Open Email Client</a>
+              <button type="button" class="btn btn-ghost" data-copy-email="contact@aurevant.digital">Copy Email</button>
+            </div>
+          </div>
+
+          <div class="card" style="margin-top:1.35rem;">
+            <div class="card-num">Direct Routing</div>
+            <h3>Which specialist can help?</h3>
+            <ul>
+              <li><strong>X — Cybersecurity:</strong> Posture reviews, API security, risk &amp; resilience</li>
+              <li><strong>Y — System Design:</strong> Architecture blueprints, migrations &amp; scalability</li>
+              <li><strong>Z — Digital Experience:</strong> Website audits, accessibility &amp; UX quality</li>
+            </ul>
+            <p style="font-size:0.84rem;color:var(--ink-muted);margin-top:0.9rem;padding-top:0.8rem;border-top:1px solid var(--border-light);margin-bottom:0;">
+              <strong>Confidential Introductions:</strong> Full identities and credentials for <strong>X, Y, and Z</strong> are shared directly with serious organisations genuinely evaluating an engagement.
+            </p>
+          </div>
+        </div>
+
+        <!-- Static Mailto Composer -->
+        <div class="form-card">
+          <div class="eyebrow eyebrow-dark">Quick Message</div>
+          <h2 style="font-family:var(--serif);font-size:1.65rem;color:var(--navy);margin-bottom:1.1rem;">Send an inquiry</h2>
+
+          <form id="inquiry-form" data-recipient="contact@aurevant.digital" novalidate>
+            <div class="form-alert" id="form-alert" role="alert" hidden></div>
+
+            <div class="field">
+              <label for="name">Your Name</label>
+              <input id="name" name="name" type="text" placeholder="Jane Doe" autocomplete="name" aria-describedby="name-error" required />
+              <div class="field-error" id="name-error" role="alert"></div>
+            </div>
+
+            <div class="field">
+              <label for="email">Your Email</label>
+              <input id="email" name="email" type="email" placeholder="you@company.com" autocomplete="email" aria-describedby="email-error" required />
+              <div class="field-error" id="email-error" role="alert"></div>
+            </div>
+
+            <div class="field">
+              <label for="topic">Area of Interest</label>
+              <select id="topic" name="topic">
+                <option value="General Inquiry / About Us">General Inquiry / About Us</option>
+                <option value="Cybersecurity (X)">Cybersecurity — Practice Lead X</option>
+                <option value="System Design (Y)">System Design — Practice Lead Y</option>
+                <option value="Digital Experience (Z)">Digital Experience — Practice Lead Z</option>
+                <option value="Website Analyzer Audit Report">Website Analyzer Audit Report</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="message">How can we help?</label>
+              <textarea id="message" name="message" placeholder="Share a brief note about your goals or questions…" aria-describedby="message-error" required></textarea>
+              <div class="field-error" id="message-error" role="alert"></div>
+            </div>
+
+            <button type="submit" class="btn btn-navy" style="width:100%;">Compose Email to Aurevant &rarr;</button>
+            <p class="form-hint">Submitting opens your default email app pre-filled with your message to <strong>contact@aurevant.digital</strong>.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand" href="index.html" style="margin-bottom:0.85rem;">
+            <img src="aurevant.svg" alt="Aurevant logo" />
+            <span class="brand-text">
+              <span class="brand-name">Aurevant</span>
+              <span class="brand-sub">Digital Advisory</span>
+            </span>
+          </a>
+          <p style="font-size:0.9rem;max-width:340px;">Advisory and diagnostics spanning Cybersecurity, System Design, and Digital Experience.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="industries.html">Industries</a></li>
+            <li><a href="clients.html">Clients</a></li>
+            <li><a href="team.html">Management Team</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:contact@aurevant.digital">contact@aurevant.digital</a></li>
+            <li><a href="contact.html">Send an Inquiry &rarr;</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2027</span> Aurevant Digital. All rights reserved.</span>
+        <span>aurevant.digital</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="i18n.js"></script>
+</body>
+</html>
